@@ -53,7 +53,7 @@
           <LinkButton href="https://lounge.mkcentral.com/mk8dx">{$LL.LOUNGE.WEBSITE()}</LinkButton>
         </div>
         <div class="mb-2 mx-2">
-          <DiscordInviteButton href="https://discord.gg/4A4HUrPYh" />
+          <DiscordInviteButton href="https://discord.gg/FWctGrtgR6" />
         </div>
       </div>
     </div>
